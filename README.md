@@ -4,13 +4,19 @@ Pickvelo Seller AI is a free app for Bangladeshi online sellers.
 
 ## Download
 
-Download the Android APK from the [v1.0 release](https://github.com/pickvelo/pickvelo-seller-ai/releases/tag/v1.0):
+Download the Android APK from the [latest release](https://github.com/pickvelo/pickvelo-seller-ai/releases/latest):
 
-**[Download pickvelo-seller-ai.apk](https://github.com/pickvelo/pickvelo-seller-ai/releases/download/v1.0/pickvelo-seller-ai.apk)**
+**[Download pickvelo-seller-ai.apk](https://github.com/pickvelo/pickvelo-seller-ai/releases/latest/download/pickvelo-seller-ai.apk)**
 
 ## বাংলায় পরিচিতি
 
 Pickvelo Seller AI বাংলাদেশের অনলাইন বিক্রেতাদের জন্য তৈরি একটি ফ্রি অ্যাপ। এটি বিক্রেতাদের তাদের অনলাইন ব্যবসার কাজ সহজ করতে সাহায্য করার জন্য তৈরি করা হয়েছে।
+
+## হিসাব module
+
+v1.1-এ নতুন **হিসাব** tab যোগ হয়েছে। হিসাব tab-এ বিক্রয়, ক্রয়, বাকি খাতা, টাকা গ্রহণ, পেমেন্ট, খরচ, রিটার্ন ও অগ্রিম রাখা যায়। আরও আছে COD পাওনা, stock, মাসের লাভ, report, backup ও PIN lock।
+
+সম্পূর্ণ ফ্রি, offline ব্যবহার করা যায়, login ছাড়া।
 
 ## Install steps
 
